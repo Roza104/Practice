@@ -7,12 +7,20 @@
 .head{
     display: flex;
     justify-content: space-between;
-    padding: 3rem;
+    padding: 2rem;
 }
 .name p{
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: bold;
     font-style: italic;
+}
+.name img{
+    height: 60px;
+    width: 60px;
+    position: absolute;
+    left:10px;
+    top: 50px;
+    border-radius: 20%;
 }
 
 span{
@@ -20,14 +28,18 @@ span{
 }
 
 .mode{
-    background-color: rgb(0, 0, 0);
+    background-color: rgb(12, 12, 12);
 
+}
+.mode:hover{
+    background-color: rgb(194, 184, 184);
+    
 }
 
 nav{
-    display: inline-flex;
-    align-items: end;
-    justify-content: right;
+    display:flex;
+    align-items: center;
+    justify-content: center;
     gap: 1.5rem;
     padding: 0.8rem 1.2rem;
     border: 2px solid black;
@@ -35,7 +47,7 @@ nav{
 }
 
 nav a{
-    color: black;
+    color: rgb(0, 0, 0);
     text-decoration: none;
     padding:10px 5px;
     background-color: rgb(206, 206, 206) ;
@@ -44,9 +56,9 @@ nav a{
 
 
 }
- nav :hover{
-    color: white;
-    background-color: black;
+ nav a:hover{
+    color: rgb(16, 15, 15);
+    background-color: rgb(234, 217, 217);
     padding: 10px 5px;
     border-radius: 8px;
 
@@ -75,7 +87,87 @@ nav a{
     background-color: rgb(227, 251, 251);
 }
 
-
   /* End Main Section */
+
+   /* Start Info Section */
+.Info{
+    background-color: rgb(242, 224, 198);
+    border-radius: 25px;
+    margin-top: 100px;
+    padding-bottom:1px;
+   }
+.photo img{
+    width: 100px;
+    height:150px;
+    border-radius:10px;
+    position:relative;
+    top: -70px;
+}
+
+.name1{
+    font-weight:bold;
+    position: relative;
+    top: -70px;
+}
+.Oco{
+     position: relative;
+    top: -70px;
+    font-size:small;
+    color: rgb(113, 104, 91);
+
+}
+.social a{
+    border: 2px solid black;
+    padding: 20px 25px;
+    border-radius: 8px ;
+    color: rgb(7, 7, 7);
+    text-decoration: none;
+    position: relative;
+    top: -45px;
+   
+}
+a:hover{
+
+    color: white;
+    background-color: rgb(231, 211, 211);
+    padding: 20px 25px;
+    border-radius: 8px;
+}
+
+footer{
+    background-color: rgb(247, 212, 212);
+    margin-top:50px;
+    margin-bottom:50px;
+    padding: 10px;
+    border-radius: 8px;
+    position: relative;
+    top: -45px;
+   
+}
+ .d1{
+    font-weight: bold;
+ }
+ .btn{
+    display:block;
+    background-color: rgb(221, 177, 95);
+    padding: 10px 20px;
+    border:none;
+    border-radius: 25px;
+    color:rgb(255, 255, 255);
+    align-items: 10px;
+    margin: 0 auto;
+    cursor: pointer;
+ }
+ 
+ /* End Info Section*/
+
+   /* Start Marge Main Section*/
+    
+
+
+
+   /* End Marge Main Section*/
+
+
 
  
