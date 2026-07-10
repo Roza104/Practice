@@ -1,9 +1,9 @@
 *{
-    margin: 0%;
+    margin: 10px;
     padding: 0%;
     font-family: sans-serif;
 }
-
+/* start head and navigation */
 .head{
     display: flex;
     justify-content: space-between;
@@ -51,5 +51,31 @@ nav a{
     border-radius: 8px;
 
  }
+ /* End head and navigation */
+ 
+ /* start Main Section */
+ main{
+    padding: 10px;
+
+ }
+ .what > div:last-child{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+ }
+.job{
+    padding:1rem;
+    border:1px solid rgb(29, 27, 27);
+    border-radius: .5rem;
+}
+.c1{
+    background-color: rgb(237, 203, 203);
+
+}
+.c2{
+    background-color: rgb(227, 251, 251);
+}
+
+
+  /* End Main Section */
 
  
